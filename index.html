@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ReBreve Inc.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">
+      <span class="logo-main">ReBreve</span>
+      <span class="logo-sub">INC.</span>
+    </div>
+
+    <ul class="menu" id="menu">
+      <li><a href="#philosophy" data-ja="企業理念" data-en="Philosophy"></a></li>
+      <li><a href="#bpo" data-ja="BPO事業" data-en="BPO"></a></li>
+      <li><a href="#event" data-ja="イベント企画" data-en="Events"></a></li>
+      <li><a href="#ses" data-ja="SES事業" data-en="SES"></a></li>
+      <li><a href="#contact" data-ja="問い合わせ" data-en="Contact"></a></li>
+    </ul>
+
+    <div class="lang-switch">
+      <button id="btn-ja" onclick="setLang('ja')" class="active">JP</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero fade">
+  <img src="images/idea.png">
+  <div class="hero-text">
+    <h1 data-ja="人と企業の未来を創る"
+        data-en="Creating the Future of People and Business"></h1>
+    <p data-ja="成長を支えるプロフェッショナル集団"
+       data-en="A professional team supporting growth"></p>
+  </div>
+</section>
+
+<section id="philosophy" class="fade">
+  <h2 data-ja="企業理念" data-en="Philosophy"></h2>
+  <p data-ja="人を中心に、信頼と挑戦を大切にします。"
+     data-en="We value people, trust, and continuous challenge."></p>
+</section>
+
+<section id="bpo" class="fade split">
+  <img src="images/BPO.png">
+  <div>
+    <h2 data-ja="BPO事業" data-en="BPO Services"></h2>
+    <p data-ja="業務効率化を支援するBPOサービス"
+       data-en="BPO services that improve business efficiency"></p>
+  </div>
+</section>
+
+<section id="event" class="fade split reverse">
+  <img src="images/event.png">
+  <div>
+    <h2 data-ja="イベント企画・運営" data-en="Event Planning"></h2>
+    <p data-ja="企画から運営までワンストップ"
+       data-en="One-stop planning and management"></p>
+  </div>
+</section>
+
+<section id="ses" class="fade split">
+  <img src="images/ses.png">
+  <div>
+    <h2 data-ja="SES事業" data-en="SES Services"></h2>
+    <p data-ja="ITエンジニアによる技術支援"
+       data-en="IT engineer technical support"></p>
+  </div>
+</section>
+
+<section id="contact" class="contact fade">
+  <div class="contact-box">
+    <h2 data-ja="お問い合わせ" data-en="Contact Us"></h2>
+    <p data-ja="お気軽にお問い合わせください。"
+       data-en="Please feel free to contact us."></p>
+
+    <form>
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <textarea rows="5" placeholder="Message"></textarea>
+      <button type="submit"
+        data-ja="送信する"
+        data-en="Send Message"></button>
+    </form>
+  </div>
+</section>
+
+<footer>© ReBreve Inc.</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
